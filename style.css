@@ -1,0 +1,32 @@
+body{
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: white;
+}
+
+p{
+    color: grey;
+}
+
+button{
+    background-color: grey;
+    color: black;
+    border: none;
+    padding: 20px 10px;
+    cursor: pointer;
+    border-radius: 25px;
+}
+
+button:hover {
+    background-color: rgb(67, 64, 64);
+}
+
+div{
+    text-align: left;
+    padding: 10px;
+}
+
+.redes {
+    text-align: center;
+}
